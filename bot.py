@@ -222,7 +222,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 log = logging.getLogger("chatfight")
 
 # ============ CONFIG: sab kuch yahin likha hai, Railway Variables ki zaroorat nahi ============
-BOT_TOKEN = "9278647061:AAG0B0Ry6Ly2TrFyg3wIlvM5-CLbr8DNmFE"
+BOT_TOKEN = "9278647061:AAFrIQ3ikKcVGnPuWHZ358nOVgyP3xoYl00"
 ADMIN_IDS_TEXT = "6363076072"      # owner Telegram IDs, comma se alag
 TIMEZONE = "Asia/Kolkata"          # din ka reset is time zone se hota hai
 BOT_NAME = "CHAT FIGHT"
